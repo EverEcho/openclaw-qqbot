@@ -1000,7 +1000,7 @@ export async function startGateway(ctx: GatewayContext): Promise<void> {
               },
             },
             replyOptions: {
-              disableBlockStreaming: true,
+              disableBlockStreaming: false,
             },
           });
 
